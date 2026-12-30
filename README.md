@@ -15,4 +15,4 @@ roothide 越狱，arm64 + arm64e，依赖 Mobilesubstrate 与 PreferenceLoader�
 ## 仓库发布信息
 
 - 版本：`1.0.6`
-- Release 附件：`CamDIY_1.0.6_相机增强.deb`
+- Release 附件：`CamDIY_1.0.6.deb`
