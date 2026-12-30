@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>title</key>
+	<string>CamDIY</string>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>相机增强 · CamDIY</string>
+			<key>footerText</key>
+			<string>复刻 AxsSST 相机部分。改开关即时生效，无需 respring。</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>defaults</key>
+			<string>com.camdiy</string>
+			<key>key</key>
+			<string>enabled</string>
+			<key>label</key>
+			<string>启用 CamDIY</string>
+			<key>default</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSGroupCell</string>
+			<key>label</key>
+			<string>相机功能</string>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>defaults</key>
+			<string>com.camdiy</string>
+			<key>key</key>
+			<string>videoPauseResume</string>
+			<key>label</key>
+			<string>录像暂停/继续</string>
+			<key>default</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>defaults</key>
+			<string>com.camdiy</string>
+			<key>key</key>
+			<string>videoFlash</string>
+			<key>label</key>
+			<string>录像中开关闪光灯</string>
+			<key>default</key>
+			<false/>
+		</dict>
+		<dict>
+			<key>cell</key>
+			<string>PSSwitchCell</string>
+			<key>defaults</key>
+			<string>com.camdiy</string>
+			<key>key</key>
+			<string>msTimer</string>
+			<key>label</key>
+			<string>录像计时显示毫秒</string>
+			<key>default</key>
+			<false/>
+		</dict>
+	</array>
+</dict>
+</plist>

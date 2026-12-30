@@ -1,0 +1,14 @@
+Package: com.camdiy
+Name: CamDIY
+Version: 1.0.6
+Description: 相机增强（复刻 AxsSST 相机部分）。
+ * 录像时快门旁暂停/继续录制（暂停时快门内圈变黄、计时冻结）
+ * 点击帧率/分辨率切换录像格式（弹窗列出设备支持的档位）
+ * 录像中可开关闪光灯
+ * 录像计时显示毫秒
+ 设置 App 内 CamDIY 页面可逐项开关，改完即时生效无需 respring。
+Maintainer: camdiy
+Author: camdiy
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader
+Architecture: iphoneos-arm64e
